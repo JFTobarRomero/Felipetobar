@@ -1,0 +1,14 @@
+{
+  "name": "proyecto_licitaciones",
+  "version": "1.0.0",
+  "description": "Plataforma fullstack de licitaciones",
+  "scripts": {
+    "backend": "cd backend && python -m uvicorn app.main:app --host 127.0.0.1 --port 8001 --reload",
+    "frontend": "cd frontend && npx vite",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
